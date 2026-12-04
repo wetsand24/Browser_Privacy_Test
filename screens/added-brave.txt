@@ -1,0 +1,10 @@
+Brave 1.100.59, BraveBrowserStandaloneSetup.exe
+Added to Windows
+
+Name                                                                     | Kind    | When it runs
+-------------------------------------------------------------------------+---------+-------------
+Brave Update Service (brave)                                             | service | at boot
+Brave Update Service (bravem)                                            | service | on demand
+Brave Elevation Service (BraveElevationService)                          | service | on demand
+BraveSoftwareUpdateTaskMachineCore{49FB1C9F-0F19-435E-B04B-2DEFCD8D7CA0} | task    | logon+daily
+BraveSoftwareUpdateTaskMachineUA{3FB467F3-2892-49E5-BAC1-7F54051D3B4B}   | task    | hourly
