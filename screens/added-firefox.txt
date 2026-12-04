@@ -1,0 +1,7 @@
+Firefox 161.0.1, Firefox Setup 161.0.1.exe
+Added to Windows
+
+Name                                           | Kind    | When it runs
+-----------------------------------------------+---------+-------------
+Mozilla Maintenance Service                    | service | on demand
+Firefox Default Browser Agent 308046B0AF4A39CB | task    | daily
