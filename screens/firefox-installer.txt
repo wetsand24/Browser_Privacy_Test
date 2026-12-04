@@ -1,0 +1,9 @@
+ Firefox    its installer, before the test window                                 run r1_firefox
+
+   program: setup.exe, unpacked and started by Firefox Setup 161.0.1.exe
+   server: incoming.telemetry.mozilla.org (Mozilla's report address)
+   when: 80.9 s before Firefox was launched for the test (install began 153.2 s before)
+   how: 1 encrypted connection (HTTPS, port 443)
+   readable: no, the installer wrote no key to the key log
+
+   (program from the Windows Security log; time from the network capture)
