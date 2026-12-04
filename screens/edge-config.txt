@@ -1,0 +1,13 @@
+ message 4    msedge.exe  ->  config.edge.skype.com                     15.3 s after Edge opened
+ GET /config/v1/Edge/158.0.4370.45
+ 9 of 26 parameters shown
+
+     clientid = -1141246627426137562
+     sessionid = 0
+     installdate = 1796255357
+     osname = win
+     osver = 10.0.26300
+     osarch = x86_64
+     devicefamily = desktop
+     deviceform = ""
+     channel = stable
