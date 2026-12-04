@@ -1,0 +1,6 @@
+ message 6    firefox.exe  ->  aus5.mozilla.org                             16.0 s into the test
+ GET /update/6/Firefox/161.0.1/20261130185826/WINNT_x86_64-msvc-x64/en-US/release/
+         Windows_NT%2010.0.0.0.26300.9457%20(x64)/
+         ISET:SSE4_2,
+         MEM:6143/
+         default/default/update.xml?force=1
