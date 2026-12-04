@@ -1,0 +1,20 @@
+ message 2    duckduckgo.webview.exe  ->  gclient-browser.duckduckgo.com   second start, 63.3 s in
+ POST /service/update2/json                                                    JSON, 5,723 bytes
+ lines 22 to 37 of 42
+
+   domainjoined: false
+   hw
+     avx: true
+     physmemory: 6
+     sse: true
+     sse2: true
+     sse3: true
+     sse41: true
+     sse42: true
+     ssse3: true
+   ismachine: true
+   os
+     arch: x86_64
+     deviceformfactor: desktop
+     platform: Windows
+     version: 10.0.26300.9457
