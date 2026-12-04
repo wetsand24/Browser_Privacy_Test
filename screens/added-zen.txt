@@ -1,0 +1,7 @@
+Zen 1.25b, zen.installer.exe
+Added to Windows
+
+Name                                       | Kind    | When it runs
+-------------------------------------------+---------+-------------
+Mozilla Maintenance Service                | service | on demand
+Zen Default Browser Agent F0DC299D809B9700 | task    | daily
