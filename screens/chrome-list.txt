@@ -1,0 +1,45 @@
+ Chrome    chrome.exe    every request I could read in the first 5 minutes
+
+   1   30.6 s  GET  clients2.google.com/time/1/current
+   2   30.9 s  GET  clientservices.googleapis.com/chrome-variations/seed
+   3   32.4 s  POST update.googleapis.com/service/update2/json
+   4   32.5 s  GET  edgedl.me.gvt1.com/edgedl/diffgen-puffin/ceofaddef...(32 chars)/8fb065ab8...
+   5   33.4 s  GET  www.gstatic.com/ohttp_gateway/hpke_public_keys/v1/sbc_prod
+   6   38.9 s  POST optimizationguide-pa.googleapis.com/v1:GetModels
+   7   40.1 s  GET  clients2.google.com/service/update2/crx
+   8   40.2 s  GET  clients2.googleusercontent.com/crx/blobs/ARGaeZIT...(164 chars)/GHBMNNJOO...
+   9   40.4 s  GET  redirector.gvt1.com/edgedl/chromewebstore/L2Nocm9tZ...(66 chars)...
+  10   40.4 s  GET  rr7---sn-[location hidden].gvt1.com/edgedl/chromewebstore/L2Nocm9tZ...
+  11   43.5 s  GET  www.google.com/async/folae
+  12   43.5 s  POST accounts.google.com/ListAccounts
+  13   55.2 s  POST update.googleapis.com/service/update2/json
+  14   55.5 s  POST update.googleapis.com/service/update2/json
+  15   55.6 s  GET  edgedl.me.gvt1.com/edgedl/diffgen-puffin/jidecimaf...(32 chars)/c014be9ed...
+  16   68.6 s  GET  optimizationguide-pa.googleapis.com/downloads
+  17   68.6 s  GET  optimizationguide-pa.googleapis.com/downloads
+  18   72.7 s  POST update.googleapis.com/service/update2/json
+  19   73.7 s  GET  optimizationguide-pa.googleapis.com/downloads
+  20   73.7 s  GET  optimizationguide-pa.googleapis.com/downloads
+  21   74.7 s  GET  optimizationguide-pa.googleapis.com/downloads
+  22   75.0 s  GET  optimizationguide-pa.googleapis.com/downloads
+  23   75.3 s  GET  optimizationguide-pa.googleapis.com/downloads
+  24   75.5 s  GET  optimizationguide-pa.googleapis.com/downloads
+  25   76.5 s  GET  optimizationguide-pa.googleapis.com/downloads
+  26   78.1 s  GET  optimizationguide-pa.googleapis.com/downloads
+  27   78.3 s  GET  optimizationguide-pa.googleapis.com/downloads
+  28   78.8 s  GET  optimizationguide-pa.googleapis.com/downloads
+  29   87.3 s  POST www.googleapis.com/chromewebstore/v1.1/items/verify
+  30   90.5 s  POST update.googleapis.com/service/update2/json
+  31   90.8 s  POST clientservices.googleapis.com/uma/v2
+  32  104.4 s  POST update.googleapis.com/service/update2/json
+  33  122.5 s  POST update.googleapis.com/service/update2/json
+  34  131.0 s  POST update.googleapis.com/service/update2/json
+  35  136.0 s  GET  safebrowsing.googleapis.com/v5/hashLists:batchGet
+  36  143.6 s  POST update.googleapis.com/service/update2/json
+  37  160.5 s  POST update.googleapis.com/service/update2/json
+  38  181.4 s  POST update.googleapis.com/service/update2/json
+  39  206.5 s  POST update.googleapis.com/service/update2/json
+  40  235.8 s  POST update.googleapis.com/service/update2/json
+  41  269.3 s  POST update.googleapis.com/service/update2/json
+
+ 41 requests
