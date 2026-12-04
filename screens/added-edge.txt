@@ -1,0 +1,10 @@
+Microsoft Edge 158, came with Windows (not installed by us)
+Already in Windows
+
+Name                                                                     | Kind    | When it runs
+-------------------------------------------------------------------------+---------+-------------
+Microsoft Edge Update Service (edgeupdate)                               | service | at boot
+Microsoft Edge Update Service (edgeupdatem)                              | service | on demand
+Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)         | service | on demand
+MicrosoftEdgeUpdateTaskMachineCore{B3E9B4B4-7D36-42DC-8BE8-65566A837B9E} | task    | logon+daily
+MicrosoftEdgeUpdateTaskMachineUA{B8A0A78C-058F-4303-AEFF-B65FE3FB4EBF}   | task    | hourly
