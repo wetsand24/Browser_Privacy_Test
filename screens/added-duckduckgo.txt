@@ -1,0 +1,9 @@
+DuckDuckGo 0.183, DuckDuckGo .msixbundle app package
+Added to Windows
+
+Name                                                   | Kind     | When it runs
+-------------------------------------------------------+----------+--------------
+DuckDuckGo Startup Boost (DuckDuckGoStartupBoost)      | startup  | sign-in, off in this test
+DuckDuckGo (allow inbound TCP, DuckDuckGo.WebView.exe) | firewall | always on
+DuckDuckGo (allow inbound UDP, DuckDuckGo.WebView.exe) | firewall | always on
+DuckDuckGo (allow outbound, the app package)           | firewall | always on

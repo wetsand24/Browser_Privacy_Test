@@ -1,0 +1,7 @@
+Google Chrome 158, ChromeSetup.exe, per-user install
+Added to Windows
+
+Name                                                                    | Kind    | When it runs
+------------------------------------------------------------------------+---------+-------------
+GoogleUpdaterTaskUser159.0.8140.0{72DB2102-F83C-47FF-BD0D-9A650D1A960B} | task    | logon+hourly
+GoogleUpdaterTaskUser159.0.8140.0                                       | startup | at sign-in

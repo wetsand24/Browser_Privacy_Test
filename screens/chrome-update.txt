@@ -1,0 +1,24 @@
+ message 3    chrome.exe  ->  update.googleapis.com                   32.4 s after Chrome opened
+ POST /service/update2/json                                                      JSON, 867 bytes
+ lines 17 to 36 of 43
+
+   domainjoined: false
+   hw
+     avx: true
+     physmemory: 6
+     sse: true
+     sse2: true
+     sse3: true
+     sse41: true
+     sse42: true
+     ssse3: true
+   ismachine: true
+   os
+     arch: x86_64
+     deviceformfactor: desktop
+     platform: Windows
+     version: 10.0.26300.9457
+   prodversion: 158.0.8127.108
+   protocol: 4.0
+   requestid: {2a80502c-9650-4ea6-b481-890fb308f52d}
+   sessionid: {dac2d334-1cc9-4269-ace6-6d001367ff33}

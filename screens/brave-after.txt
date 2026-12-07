@@ -1,0 +1,14 @@
+ Brave    still running a minute after the window closed                     closed 00:27:06 UTC
+
+   program                        started by                      started (UTC)
+   BraveUpdate.exe                svchost.exe                     00:22:59
+   BraveUpdate.exe                svchost.exe                     00:23:00
+   BraveUpdate.exe                services.exe                    00:23:07
+   brave_installer-delta-x64.exe  BraveUpdate.exe                 00:23:29
+   setup.exe                      brave_installer-delta-x64.exe   00:23:31
+   setup.exe                      setup.exe                       00:23:31
+
+   brave.exe: none running
+   connections in that minute: 0
+   (all six started during the 5 minutes, before the close;
+    the delta installer runs from Brave's Update\Install folder)

@@ -1,0 +1,8 @@
+Opera GX 140, Opera_GX_140.0.6074.73_Setup_x64.exe
+Added to Windows
+
+Name                                               | Kind    | When it runs
+---------------------------------------------------+---------+-------------
+Opera GX scheduled assistant Autoupdate 1796258127 | task    | boot+daily
+Opera GX scheduled Autoupdate 1796258124           | task    | boot+daily
+Opera GX Browser Assistant                         | startup | at sign-in

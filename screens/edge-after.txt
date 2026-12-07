@@ -1,0 +1,19 @@
+ Edge    a minute after the window closed, startup boost on (as shipped)     closed 18:47:00 UTC
+
+   program                   --type                                  started (UTC)
+   msedge.exe                main, --no-startup-window               18:47:01.927  +1.6 s
+   msedge.exe                crashpad-handler                        18:47:01.959  +1.7 s
+   msedge.exe                utility network.mojom.NetworkService    18:47:02.000  +1.7 s
+   msedge.exe                gpu-process                             18:47:02.000  +1.7 s
+   msedge.exe                utility storage.mojom.StorageService    18:47:02.020  +1.7 s
+   msedge.exe                renderer                                18:47:03.053  +2.8 s
+   msedge.exe                renderer                                18:47:03.166  +2.9 s
+   MicrosoftEdgeUpdate.exe   /c, running before Edge was opened      2026-12-02 21:20:53
+
+   connections in that minute: 18, all msedge.exe
+
+ Edge    the same minute with startup boost off                              closed 18:49:06 UTC
+
+   msedge.exe: none running
+   MicrosoftEdgeUpdate.exe   the same updater                        2026-12-02 21:20:53
+   connections in that minute: 1, 0.2 s after the close

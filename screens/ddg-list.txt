@@ -1,0 +1,61 @@
+ DuckDuckGo    second start    every connection in the first 5 minutes            54 connections
+
+   its own programs, all to duckduckgo.com names:
+   1    0.8 s  duckduckgo.exe           staticcdn.duckduckgo.com           not readable
+   2    0.8 s  duckduckgo.exe           staticcdn.duckduckgo.com           not readable
+   3    0.8 s  duckduckgo.exe           staticcdn.duckduckgo.com           not readable
+   4    0.8 s  duckduckgo.exe           staticcdn.duckduckgo.com           not readable
+   5    0.8 s  duckduckgo.exe           staticcdn.duckduckgo.com           not readable
+   6    1.2 s  duckduckgo.exe           improving.duckduckgo.com           not readable
+   7    1.4 s  duckduckgo.updater.exe   staticcdn.duckduckgo.com           not readable
+   8    2.7 s  duckduckgo.updater.exe   improving.duckduckgo.com           not readable
+   9    7.4 s  duckduckgo.exe           improving.duckduckgo.com           not readable
+  10    9.8 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  11   11.4 s  duckduckgo.exe           improving.duckduckgo.com           not readable
+  12   32.0 s  duckduckgo.exe           duckduckgo.com                     not readable
+  13   63.3 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  14   64.0 s  duckduckgo.exe           duckduckgo.com                     not readable
+  15   65.8 s  duckduckgo.exe           improving.duckduckgo.com           not readable
+  16   88.1 s  duckduckgo.webview.exe   improving.duckduckgo.com           not readable
+  17   94.6 s  duckduckgo.exe           duckduckgo.com                     not readable
+  18  122.0 s  duckduckgo.exe           duckduckgo.com                     not readable
+  19  127.2 s  duckduckgo.exe           improving.duckduckgo.com           not readable
+  20  128.1 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  21  132.5 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  22  154.3 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  23  183.4 s  duckduckgo.exe           duckduckgo.com                     not readable
+  24  193.2 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  25  218.9 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  26  244.6 s  duckduckgo.exe           duckduckgo.com                     not readable
+  27  248.9 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+  28  283.7 s  duckduckgo.webview.exe   gclient-browser.duckduckgo.com     readable
+
+   Windows' download service (BITS) fetching the engine's updates from Google's download host:
+  29   63.6 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  30   63.8 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  31   72.3 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  32   72.4 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  33   85.2 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  34   85.3 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  35  102.3 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  36  102.4 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  37  123.9 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  38  124.0 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  39  128.4 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  40  128.5 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  41  137.2 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  42  137.2 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  43  150.2 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  44  150.2 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  45  167.5 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  46  167.5 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  47  188.9 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  48  189.0 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  49  214.8 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  50  214.9 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  51  244.8 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  52  245.0 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  53  278.9 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+  54  279.0 s  svchost.exe              edgedl.me.gvt1.com                 plain HTTP
+
+ 28 + 26 connections

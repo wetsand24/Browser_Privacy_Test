@@ -1,0 +1,17 @@
+ Opera GX    opera.exe    10 of 23 requests in half a second      12.6 to 13.0 s after it opened
+
+ GET merchandise.opera-api.com/api/v2/partner-rules
+       ? country=ca & language=en-us & product=gx & ab_bucket=200
+ GET merchandise.opera-api.com/api/v1/search-ads/keywords
+       ? product=gx & language=en-US & country=CA & ab_bucket=200
+ GET gaming-ext-merchandise.opera-api.com/api/v1/game-deals/suggestions
+       ? country=ca & language=en-us & product=gx & ab_bucket=200
+
+ GET sd-images.operacdn.com/api/v1/keywords/   one download per list:
+       all-row-shopify-shopify-intent-trigger
+       top-travel-cities-ca
+       all-row-gaming-intent-roblox
+       all-row-gaming-intent-fortnite
+       all-row-gaming-intent-valorant
+       all-row-gaming-intent-minecraft
+       all-row-gaming-intent-xboxgamepass

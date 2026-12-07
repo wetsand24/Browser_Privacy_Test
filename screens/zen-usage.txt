@@ -1,0 +1,24 @@
+ message 69    zen.exe  ->  incoming.telemetry.mozilla.org                  48.8 s into the test
+ POST /submit/firefox-desktop/usage-reporting/1/27050f50-435c-415...(36 chars)   JSON, 608 bytes
+
+   metrics
+     quantity
+       usage.windows_build_number: 26300
+       usage.windows_user_profile_age_in_days: 5
+     uuid
+       usage.profile_group_id: 6db5f7f6-00bd-4fda-895a-0062c81039d1
+       usage.profile_id: a5f5676a-88a3-4479-9e74-2adcb567fddf
+     boolean
+       usage.windows_backup_enabled: false
+       usage.is_default_browser: false
+     counter
+       browser.engagement.uri_count: 1
+     string
+       usage.distribution_id: default
+       usage.app_display_version: 161.0
+       usage.app_channel: release
+       usage.os: WINNT
+       usage.app_build: 20261129013403
+       usage.os_version: 10.0
+     datetime
+       usage.first_run_date: 2026-12-03+00:00

@@ -1,0 +1,13 @@
+ message 2    brave.exe  ->  go-updater.brave.com                      57.4 s after Brave opened
+ POST /extensions                                                                JSON, 657 bytes
+ lines 14 to 22 of 29
+
+   arch: x64
+   dedup: cr
+   hw
+   ismachine: true
+   os
+     arch: x86_64
+     deviceformfactor: desktop
+     platform: Windows
+     version: 10.0.26300.9457

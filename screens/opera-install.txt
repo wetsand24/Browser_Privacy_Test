@@ -1,0 +1,14 @@
+ Opera GX    during its install, before the test window                           run r1_operagx
+
+   opera.exe: 0 connections before the launch
+
+      when  program                 server                                          readable
+  -134.7 s  installer.exe           autoupdate.opera.com                            no
+  -134.7 s  installer.exe           desktop-netinstaller-sub.osp.opera.software     no
+  -134.0 s  installer.exe           features.opera-api2.com                         no
+   -90.9 s  installer.exe           desktop-netinstaller-sub.osp.opera.software     no
+   -84.3 s  browser_assistant.exe   desktop-assistant-sub.osp.opera.software        no
+
+   (5 encrypted connections, none in the key log. installer.exe also made 2 plain-HTTP
+    certificate-check connections, readable, with nothing about the PC in them.
+    Times: seconds relative to the launch, minus = before it.)

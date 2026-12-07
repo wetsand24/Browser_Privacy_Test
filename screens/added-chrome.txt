@@ -1,0 +1,9 @@
+Google Chrome 158, ChromeSetup.exe
+Added to Windows
+
+Name                                                                       | Kind    | When it runs
+---------------------------------------------------------------------------+---------+-------------
+Google Updater Internal Service (GoogleUpdaterInternalService159.0.8140.0) | service | at boot
+Google Updater Service (GoogleUpdaterService159.0.8140.0)                  | service | at boot
+Google Chrome Elevation Service (GoogleChromeElevationService)             | service | on demand
+GoogleUpdaterTaskSystem159.0.8140.0{6BA1FEDF-03C6-4ADF-814D-F17A6072DB70}  | task    | logon+hourly

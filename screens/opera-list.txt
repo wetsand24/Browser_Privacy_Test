@@ -1,0 +1,280 @@
+ Opera GX    opera.exe    every request I could read in the first 5 minutes
+
+   1   12.6 s  GET  merchandise.opera-api.com/api/v1/kv/gaming-deals-config/active
+   2   12.6 s  GET  merchandise.opera-api.com/api/v2/partner-rules
+   3   12.6 s  GET  merchandise.opera-api.com/api/v2/onboarding-teaser
+   4   12.6 s  GET  ab-merchandise.opera-api.com/api/v3/suggestions
+   5   12.6 s  GET  merchandise.opera-api.com/api/v1/kv/continue-on-deals/active
+   6   12.6 s  GET  ab-merchandise.opera-api.com/api/v1/intents
+   7   12.6 s  GET  co-merchandise.opera-api.com/api/v2/continue-on/config
+   8   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/top-travel-cities-ca/1777990538
+   9   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/1277-travel-trigger-ca-hotel/17645...
+  10   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/travel-high-intent-keyword-en/1776...
+  11   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-shopify-shopify-intent-tri...
+  12   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/travel-trigger-short-en/1776164238
+  13   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-gaming-intent-roblox/17792...
+  14   12.8 s  GET  gaming-ext-merchandise.opera-api.com/api/v1/game-deals/suggestions
+  15   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-gaming-intent-fortnite/177...
+  16   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-gaming-intent-minecraft/17...
+  17   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-gaming-intent-valorant/177...
+  18   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-gaming-intent-riotpoints/1...
+  19   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-gaming-intent-xboxgamepass...
+  20   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-gaming-intent-genshin/1779...
+  21   12.8 s  GET  sd-images.operacdn.com/api/v1/keywords/all-row-i...(26 chars)/1794567852
+  22   13.0 s  GET  merchandise.opera-api.com/api/v1/search-ads/keywords
+  23   13.0 s  GET  co-merchandise.opera-api.com/api/v1/continue-on/blacklist
+  24   13.5 s  GET  speeddials.opera.com/api/v4/external-suggestions-config
+  25   14.1 s  GET  clients2.google.com/time/1/current
+  26   15.2 s  GET  proxy.gxcorner.games/new-content/daily-wallpapers
+  27   15.2 s  GET  autoupdate.opera.com/me/
+  28   15.2 s  GET  features.opera-api2.com/api/v2/features
+  29   15.2 s  POST sitecheck.opera.com/api/v2/check
+  30   15.2 s  POST sitecheck.opera.com/api/v2/check
+  31   15.2 s  GET  merchandise.opera-api2.com/api/teaser-gx/v2/config
+  32   15.2 s  GET  exchange.opera.com/api/v1/ecb/
+  33   15.2 s  GET  exchange.opera.com/api/v1/nbu/
+  34   15.2 s  GET  exchange.opera.com/api/v1/cmc/
+  35   19.8 s  GET  www.temu.com/
+  36   19.8 s  GET  extension-updates.opera.com/api/omaha/update/
+  37   19.8 s  GET  sd-images.operacdn.com/api/v1/images/48dcbfb43...(44 chars)
+  38   19.8 s  GET  sd-images.operacdn.com/api/v1/images/0b90e9c5e...(44 chars)
+  39   19.8 s  GET  crunchyroll.com/
+  40   19.8 s  GET  sd-images.operacdn.com/api/v1/images/4d1b7fcce...(44 chars)
+  41   19.8 s  GET  sd-images.operacdn.com/api/v1/images/c9b683a38...(44 chars)
+  42   19.8 s  GET  sd-images.operacdn.com/api/v1/images/c8622097f...(44 chars)
+  43   19.8 s  GET  sd-images.operacdn.com/api/v1/images/e548ca426...(44 chars)
+  44   19.8 s  GET  sd-suggestions.operacdn.com/api/blob/3398061a1...(64 chars)
+  45   19.8 s  GET  sd-images.operacdn.com/api/v1/images/fa3ead3d4...(44 chars)
+  46   20.0 s  GET  extension-updates.opera.com/api/omaha/update/
+  47   20.0 s  GET  extension-updates.opera.com/api/omaha/blacklist...(78 chars)
+  48   20.2 s  GET  extension-updates.opera.com/api/omaha/update/
+  49   20.2 s  GET  sd-images.operacdn.com/api/v1/images/a2d6062aa...(44 chars)
+  50   20.2 s  GET  sd-images.operacdn.com/api/v1/images/930dcc83e...(44 chars)
+  51   20.2 s  GET  sd-images.operacdn.com/api/v1/images/1b613dd62...(44 chars)
+  52   20.2 s  GET  sd-images.operacdn.com/api/v1/images/8b9b0f1e7...(44 chars)
+  53   20.2 s  GET  www.crunchyroll.com/
+  54   20.2 s  GET  extension-updates.opera.com/api/omaha/update/
+  55   22.6 s  GET  speeddials.opera.com/api/v4/suggestions
+  56   23.3 s  GET  sd-images.operacdn.com/api/v1/images/af23f9412...(44 chars)
+  57   23.3 s  GET  sd-images.operacdn.com/api/v1/images/3d1389a45...(44 chars)
+  58   23.3 s  GET  sd-images.operacdn.com/api/v1/images/cbfce8862...(44 chars)
+  59   23.3 s  GET  sd-images.operacdn.com/api/v1/images/75fc8bf2b...(44 chars)
+  60   23.3 s  GET  sd-images.operacdn.com/api/v1/images/d5fe9e1e2...(44 chars)
+  61   23.3 s  GET  sd-images.operacdn.com/api/v1/images/0c619a501...(44 chars)
+  62   23.3 s  GET  sd-images.operacdn.com/api/v1/images/0ee6cc8ba...(44 chars)
+  63   23.3 s  GET  sd-images.operacdn.com/api/v1/images/1973dd011...(44 chars)
+  64   23.3 s  GET  sd-images.operacdn.com/api/v1/images/bdb8514f3...(44 chars)
+  65   23.3 s  GET  sd-images.operacdn.com/api/v1/images/383823209...(44 chars)
+  66   23.3 s  GET  sd-images.operacdn.com/api/v1/images/b483eecd8...(44 chars)
+  67   23.5 s  GET  addons.opera.com/themes/api/catalog/1.0/themes-gallery/
+  68   23.5 s  GET  addons.opera.com/themes/api/catalog/1.0/themes-gallery/
+  69   23.9 s  GET  crunchyroll.com/apple-touch-icon.png
+  70   24.2 s  GET  www.temu.com/favicon.ico
+  71   24.3 s  GET  www.crunchyroll.com/apple-touch-icon.png
+  72   24.4 s  GET  crunchyroll.com/apple-touch-icon-precomposed.png
+  73   24.5 s  GET  www.crunchyroll.com/apple-touch-icon-precomposed.png
+  74   24.5 s  GET  static.crunchyroll.com/cxweb/assets/img/og-image.png
+  75   27.2 s  GET  redir.opera.com/www.opera.com/gx/firstrun/
+  76   27.2 s  GET  gxcorner.games/
+  77   27.2 s  GET  gxcorner.games/_app/immutable/entry/start.DNTT5dXt.js
+  78   27.2 s  GET  gxcorner.games/_app/immutable/chunks/cBa7Th08.js
+  79   27.2 s  GET  proxy.gxcorner.games/cfg
+  80   27.4 s  GET  gxcorner.games/_app/immutable/assets/app.CHcetjDQ.css
+  81   27.4 s  POST sitecheck.opera.com/api/v2/check
+  82   28.7 s  GET  gxcorner.games/_app/immutable/assets/Button.gvnCjLR-.css
+  83   28.7 s  GET  gxcorner.games/_app/immutable/assets/Loading.RfmrtheO.css
+  84   28.8 s  GET  www.opera.com/client/welcome-gx
+  85   28.9 s  GET  gxcorner.games/_app/immutable/assets/InstallMod.DKpggUN5.css
+  86   29.0 s  GET  merchandise.opera-api2.com/api/v4/teaser
+  87   29.9 s  GET  gxcorner.games/_app/immutable/assets/Tag.yZi-2Afi.css
+  88   29.9 s  GET  gxcorner.games/_app/immutable/assets/Maintenance.iWE_YN46.css
+  89   30.9 s  GET  gxcorner.games/_app/immutable/assets/Tile.Dephzlyf.css
+  90   31.0 s  GET  fonts.googleapis.com/css2
+  91   31.0 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/inter.54119bf988c4.css
+  92   31.0 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/underwave...(26 chars)
+  93   31.1 s  GET  gxcorner.games/_app/immutable/assets/Arrow.Dl9gadCW.css
+  94   31.1 s  GET  gxcorner.games/_app/immutable/assets/DealTile.BOgX0dXq.css
+  95   32.3 s  GET  gxcorner.games/_app/immutable/assets/TextExpan...(25 chars)
+  96   32.8 s  GET  gxcorner.games/_app/immutable/assets/FormCheck...(25 chars)
+  97   32.8 s  GET  gxcorner.games/_app/immutable/assets/Trailer.cUxWrHqL.css
+  98   33.2 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/gxxWelcom...(31 chars)
+  99   33.2 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/gxxWelcom...(30 chars)
+ 100   33.2 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/traffic.918cbd863b9...
+ 101   33.2 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/runtime-g...(26 chars)
+ 102   33.2 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/vendors-g...(26 chars)
+ 103   33.2 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/common-gx...(25 chars)
+ 104   33.2 s  GET  gxcorner.games/_app/immutable/assets/FormText.Cf1U_6Hz.css
+ 105   33.9 s  GET  gxcorner.games/_app/immutable/assets/ModTile.BLvOpnzx.css
+ 106   33.9 s  GET  gxcorner.games/_app/immutable/assets/v6.D4DFtj1Z.css
+ 107   35.3 s  GET  gxcorner.games/_app/immutable/assets/ShortsTile.yTc7LHf2.css
+ 108   35.3 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/04e612836...(37 chars)
+ 109   35.3 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/fa182caa2...(37 chars)
+ 110   35.3 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/781beb0da...(37 chars)
+ 111   35.4 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/ed577a91a...(37 chars)
+ 112   35.4 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/c937ae4e2...(37 chars)
+ 113   35.4 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/92c184fb4...(37 chars)
+ 114   35.4 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/033e15199...(37 chars)
+ 115   35.4 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/1255df7df...(37 chars)
+ 116   35.4 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/5fc883bc7...(37 chars)
+ 117   36.2 s  GET  gxcorner.games/_app/immutable/assets/GiveawayP...(30 chars)
+ 118   36.2 s  GET  gxcorner.games/_app/immutable/chunks/DfVaV96J.js
+ 119   36.2 s  GET  gxcorner.games/_app/immutable/chunks/BFDu70PI.js
+ 120   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/3ebfaf1c4...(37 chars)
+ 121   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/d42de9b25...(39 chars)
+ 122   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/9698cc7db...(39 chars)
+ 123   38.1 s  GET  gxcorner.games/_app/immutable/entry/app.BMWnFilP.js
+ 124   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 125   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 126   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 127   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 128   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 129   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 130   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 131   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 132   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 133   38.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 134   39.2 s  GET  gxcorner.games/_app/immutable/chunks/vmPeSV7O.js
+ 135   39.2 s  GET  gxcorner.games/_app/immutable/chunks/WrIJhSrc.js
+ 136   39.2 s  GET  gxcorner.games/_app/immutable/chunks/CO3451iE.js
+ 137   39.2 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 138   39.2 s  GET  fonts.gstatic.com/s/chakrapetch/v13/cIf6Mapbs...(34 chars)
+ 139   39.3 s  GET  af.opera.com/v1/pages/ChRDaHJv...(180 chars)
+ 140   40.6 s  GET  gxcorner.games/service-worker.js
+ 141   42.1 s  GET  gxcorner.games/_app/immutable/chunks/B1cy09Jp.js
+ 142   42.1 s  GET  gxcorner.games/_app/immutable/chunks/-G1rw5Lb.js
+ 143   42.1 s  GET  gxcorner.games/_app/immutable/chunks/anaLqy_W.js
+ 144   42.1 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 145   42.2 s  GET  www.opera.com/webmanifest-gx
+ 146   42.7 s  GET  cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/we...
+ 147   42.7 s  GET  gxcorner.games/_app/immutable/chunks/ie8RVthh.js
+ 148   42.7 s  GET  gxcorner.games/_app/immutable/chunks/BfX2P00v.js
+ 149   42.7 s  GET  gxcorner.games/_app/immutable/chunks/B-9lnpfz.js
+ 150   42.9 s  GET  www.gstatic.com/chrome/intelligence/assist/ranker/models/translate/2017/0...
+ 151   43.1 s  GET  gxcorner.games/_app/immutable/chunks/D2TiSkL4.js
+ 152   43.1 s  GET  gxcorner.games/_app/immutable/chunks/B7HGsRz4.js
+ 153   43.6 s  GET  gxcorner.games/_app/immutable/chunks/Cjl08zEM.js
+ 154   44.1 s  GET  gxcorner.games/_app/immutable/chunks/DqVYFfwt.js
+ 155   44.1 s  GET  gxcorner.games/_app/immutable/nodes/0.DOeVH0N_.js
+ 156   44.5 s  GET  gxcorner.games/_app/immutable/chunks/JuJJL1mG.js
+ 157   44.6 s  GET  gxcorner.games/_app/immutable/chunks/D7n0lSd1.js
+ 158   44.6 s  GET  gxcorner.games/_app/immutable/chunks/CIaeb_Am.js
+ 159   44.7 s  GET  gxcorner.games/_app/immutable/chunks/DgWMtHrJ.js
+ 160   45.2 s  GET  gxcorner.games/_app/immutable/chunks/DuboxGN_.js
+ 161   45.2 s  GET  gxcorner.games/_app/immutable/chunks/Cb6i7NPF.js
+ 162   45.5 s  GET  gxcorner.games/_app/immutable/chunks/CZLdI_Lu.js
+ 163   46.0 s  GET  gxcorner.games/_app/immutable/chunks/egzFtknP.js
+ 164   46.0 s  GET  gxcorner.games/_app/immutable/chunks/CY3fM7gV.js
+ 165   46.0 s  GET  gxcorner.games/_app/immutable/chunks/--HSn8Cq.js
+ 166   46.1 s  GET  gxcorner.games/_app/immutable/chunks/DUszeO98.js
+ 167   46.1 s  GET  gxcorner.games/_app/immutable/chunks/v9DjxXH6.js
+ 168   46.4 s  GET  gxcorner.games/_app/immutable/chunks/CI5T2lYN.js
+ 169   46.7 s  GET  gxcorner.games/_app/immutable/chunks/CMrIV6ul.js
+ 170   46.7 s  GET  gxcorner.games/_app/immutable/chunks/9deyh2xo.js
+ 171   46.9 s  GET  gxcorner.games/_app/immutable/chunks/CkrowX2O.js
+ 172   46.9 s  GET  gxcorner.games/_app/immutable/chunks/C9Hg4rJI.js
+ 173   46.9 s  GET  gxcorner.games/_app/immutable/chunks/Bx7Qm6lC.js
+ 174   46.9 s  GET  gxcorner.games/_app/immutable/chunks/Qqo-ML7X.js
+ 175   47.1 s  GET  gxcorner.games/_app/immutable/chunks/Bwzdl9Wh.js
+ 176   47.1 s  GET  gxcorner.games/_app/immutable/chunks/CYx5PzyT.js
+ 177   47.2 s  GET  gxcorner.games/_app/immutable/chunks/C2F7uIZj.js
+ 178   47.2 s  GET  gxcorner.games/_app/immutable/chunks/DuOEq9zj.js
+ 179   47.2 s  GET  gxcorner.games/_app/immutable/chunks/2DbG9RO2.js
+ 180   47.4 s  GET  gxcorner.games/_app/immutable/chunks/CS7XLnDh.js
+ 181   47.4 s  GET  gxcorner.games/_app/immutable/chunks/DFoS3YOV.js
+ 182   47.4 s  GET  gxcorner.games/_app/immutable/chunks/Bxqpn2r1.js
+ 183   47.5 s  GET  gxcorner.games/_app/immutable/chunks/DO1cfLN2.js
+ 184   47.5 s  GET  gxcorner.games/_app/immutable/chunks/DnuUlbk2.js
+ 185   47.7 s  GET  gxcorner.games/_app/immutable/chunks/163ZT0la.js
+ 186   48.3 s  GET  gxcorner.games/_app/immutable/chunks/VQHD3qIL.js
+ 187   48.3 s  GET  gxcorner.games/_app/immutable/chunks/BszxAnO4.js
+ 188   48.4 s  GET  gxcorner.games/_app/immutable/chunks/KZNmo1rO.js
+ 189   48.4 s  GET  gxcorner.games/_app/immutable/chunks/DpaPua-Q.js
+ 190   48.5 s  GET  gxcorner.games/_app/immutable/chunks/DZtw8R1v.js
+ 191   48.5 s  GET  gxcorner.games/_app/immutable/chunks/BnxM8bde.js
+ 192   48.5 s  GET  gxcorner.games/_app/immutable/chunks/DfkWKtlu.js
+ 193   48.5 s  GET  gxcorner.games/_app/immutable/chunks/DYmOJkhk.js
+ 194   48.6 s  GET  gxcorner.games/_app/immutable/chunks/BgoOODAl.js
+ 195   48.6 s  GET  gxcorner.games/_app/immutable/chunks/Bzvt3Pq3.js
+ 196   48.7 s  GET  gxcorner.games/_app/immutable/chunks/D3NKEOBL.js
+ 197   48.8 s  GET  gxcorner.games/_app/immutable/chunks/DnDDhqEM.js
+ 198   48.8 s  GET  gxcorner.games/_app/immutable/chunks/8A9updcf.js
+ 199   48.9 s  GET  gxcorner.games/_app/immutable/chunks/BJD9sPq0.js
+ 200   49.1 s  GET  gxcorner.games/_app/immutable/chunks/KT1IA-6-.js
+ 201   49.1 s  GET  gxcorner.games/_app/immutable/chunks/D-zsNU9I.js
+ 202   49.2 s  GET  gxcorner.games/_app/immutable/chunks/DIvEPCqQ.js
+ 203   49.2 s  GET  gxcorner.games/_app/immutable/chunks/BtWfDFX6.js
+ 204   49.2 s  GET  gxcorner.games/_app/immutable/chunks/DW7SA3yc.js
+ 205   49.2 s  GET  gxcorner.games/_app/immutable/chunks/hKyU-73t.js
+ 206   49.3 s  GET  gxcorner.games/_app/immutable/chunks/D_LslAaV.js
+ 207   49.3 s  GET  gxcorner.games/_app/immutable/chunks/r0R1osOf.js
+ 208   49.4 s  GET  gxcorner.games/_app/immutable/chunks/72VsZs8W.js
+ 209   49.5 s  GET  gxcorner.games/_app/env.js
+ 210   49.5 s  GET  gxcorner.games/favicon.ico
+ 211   49.6 s  POST sentry-relay.opera-api.com/api/672/envelope/
+ 212   49.8 s  GET  gxcorner.games/_app/immutable/chunks/Cj35qfcF.js
+ 213   49.9 s  GET  gxcorner.games/_app/immutable/nodes/1.DOnMHn1R.js
+ 214   49.9 s  GET  gxcorner.games/_app/immutable/nodes/2.BQlt4Dza.js
+ 215   49.9 s  GET  gxcorner.games/_app/immutable/chunks/B7fBvWJV.js
+ 216   49.9 s  GET  gxcorner.games/_app/immutable/assets/PageLayout.CrWkJhdz.css
+ 217   50.3 s  GET  gxcorner.games/_app/immutable/chunks/DrCKexKE.js
+ 218   50.6 s  GET  gxcorner.games/_app/immutable/chunks/BjJiAYgM.js
+ 219   50.6 s  GET  gxcorner.games/_app/immutable/chunks/D4pnS4sJ.js
+ 220   50.9 s  GET  gxcorner.games/_app/immutable/chunks/BoWMXZNh.js
+ 221   51.2 s  POST sentry-relay.opera-api.com/api/672/envelope/
+ 222   51.3 s  GET  gxcorner.games/_app/immutable/assets/search.Bm1loMr_.svg
+ 223   51.3 s  GET  gxcorner.games/_app/immutable/assets/star-outl...(25 chars)
+ 224   51.3 s  GET  gxcorner.games/_app/immutable/assets/settings.D6Lotvef.svg
+ 225   51.4 s  GET  growthbook.operacdn.com/api/features/sdk-5Uq9NxFGunKL0QxR
+ 226   51.4 s  POST sentry-relay.opera-api.com/api/672/envelope/
+ 227   51.6 s  GET  gxcorner.games/_app/immutable/assets/Inter_fvQ...(48 chars)
+ 228   51.6 s  GET  proxy.gxcorner.games/new-content/corners/desktop/[location hidden]/en
+ 229   51.6 s  GET  gxcorner.games/_app/immutable/assets/Discord.BGwfXLuy.svg
+ 230   51.8 s  GET  gxcorner.games/_app/immutable/assets/TikTok.i833OVHO.svg
+ 231   52.7 s  GET  proxy.gxcorner.games/desktop/highlights/[location hidden]/en
+ 232   52.7 s  GET  gxcorner.games/_app/immutable/assets/X.DFcuzHCK.svg
+ 233   52.7 s  GET  gxcorner.games/_app/immutable/assets/chevron-l...(28 chars)
+ 234   53.0 s  GET  gxcorner.games/_app/immutable/assets/calendar.BEWJBM0j.svg
+ 235   53.8 s  GET  gxcorner.games/_app/immutable/assets/Reddit.C68V4EGK.svg
+ 236   53.8 s  GET  gxcorner.games/_app/immutable/assets/Instagram.itPlXH_d.svg
+ 237   53.8 s  GET  proxy.gxcorner.games/new-content/corners/gx-games-external/wpojslepca2z4i...
+ 238   53.8 s  GET  proxy.gxcorner.games/new-content/corners/super-video-top/ktqtkmy3ykbdqcam...
+ 239   54.0 s  GET  gxcorner.games/_app/immutable/assets/logo.BhsT8vKL.svg
+ 240   54.3 s  GET  proxy.gxcorner.games/yt/super-videos/ktqtkmy3ykbdqcamfsoptkye
+ 241   54.3 s  GET  gxcorner.games/_app/immutable/assets/igdb-logo.CzWFgkSi.svg
+ 242   54.3 s  GET  proxy.gxcorner.games/gx-games-feed/66169a28-...(36 chars)
+ 243   54.3 s  GET  proxy.gxcorner.games/resizer/assets/daily_pos...(45 chars)
+ 244   54.3 s  GET  proxy.gxcorner.games/resizer/assets/dummy_93582ad539.png
+ 245   54.3 s  GET  proxy.gxcorner.games/resizer/assets/gxcconten...(64 chars)
+ 246   54.5 s  GET  proxy.gxcorner.games/resizer/youtube/j3YZmkP5tyA/maxresdefault.jpg
+ 247   54.5 s  GET  play.gx.games/game/ffdf025f-...(36 chars)/cover/64fc8e28-...(36 chars)/we...
+ 248   63.8 s  POST autoupdate.opera.com/
+ 249   64.0 s  GET  download3.operacdn.com/res/servicefiles/hint/hint-300237-stable.gz
+ 250   64.0 s  GET  download3.operacdn.com/res/servicefiles/partnerrules/partner_r...(44 chars)
+ 251   64.0 s  GET  download3.operacdn.com/res/servicefiles/paste_protection/paste_pro...
+ 252   64.0 s  GET  download3.operacdn.com/res/servicefiles/prefs_override/desktop/prefs_ove....
+ 253   64.0 s  GET  download3.operacdn.com/res/servicefiles/browserjsfiles/json/desktop/brows...
+ 254   64.0 s  GET  download3.operacdn.com/res/servicefiles/sitepreference/v2/siteprefs...
+ 255   66.0 s  GET  desktop-dna.osp.opera.software/v2/dna
+ 256   66.7 s  GET  addons-extensions.operacdn.com/media/direct/98/302298/8c19e1b5b...(36 chars)
+ 257   67.0 s  GET  addons-extensions.operacdn.com/media/direct/74/304074/f51587fe8...(36 chars)
+ 258   67.1 s  GET  addons-extensions.operacdn.com/media/direct/76/307476/9823a5a79...(36 chars)
+ 259   67.2 s  GET  addons-extensions.operacdn.com/media/direct/21/249921/39810a957...(36 chars)
+ 260   67.2 s  GET  addons-extensions.operacdn.com/media/direct/13/236713/a5c805a3f...(36 chars)
+ 261   67.3 s  GET  addons-extensions.operacdn.com/media/direct/96/302196/cc225940f...(36 chars)
+ 262   72.6 s  POST update.googleapis.com/service/update2/json
+ 263   97.7 s  GET  addons.opera.com/extensions/api/content-verification/1.0/signed-contents/...
+ 264  100.3 s  GET  addons.opera.com/extensions/api/content-verification/1.0/signed-contents/...
+ 265  101.0 s  GET  co-merchandise.opera-api.com/api/v1/scrapers
+ 266  102.3 s  GET  addons.opera.com/extensions/api/content-verification/1.0/signed-contents/...
+ 267  102.6 s  GET  addons.opera.com/extensions/api/content-verification/1.0/signed-contents/...
+ 268  105.2 s  GET  api.gx.me/ge/session/status
+ 269  107.1 s  GET  composer-cms.opera-api.com/api/v1/ai_prompts/for_client/aura/
+ 270  107.1 s  GET  composer-cms.opera-api.com/api/v1/chat_suggestions/for_client/aura/
+ 271  117.8 s  GET  addons.opera.com/extensions/api/content-verification/1.0/signed-contents/...
+ 272  119.2 s  POST update.googleapis.com/service/update2/json
+ 273  170.1 s  POST update.googleapis.com/service/update2/json
+ 274  225.3 s  POST update.googleapis.com/service/update2/json
+ 275  284.5 s  POST update.googleapis.com/service/update2/json
+ 276  292.2 s  GET  safebrowsing.googleapis.com/v4/threatListUpdates:fetch
+
+ 276 requests

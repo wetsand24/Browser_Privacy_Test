@@ -1,0 +1,156 @@
+ Edge    msedge.exe    requests for the news page, 41 to 57 s after Edge opened
+
+   1   40.6 s  GET  ntp.msn.com/edge/ntp
+   2   40.6 s  GET  www.bing.com/api/shopping/v1/user/shoppingsettings
+   3   40.6 s  GET  ntp.msn.com/bundles/v1/edgeChromium/latest/ruby/SSR-exten...(33 chars)
+   4   40.7 s  GET  assets.msn.com/staticsb/statics/latest/fonts/segoesans/Segoe-sans.woff2
+   5   40.7 s  GET  assets.msn.com/resolver/api/resolve/v3/config/
+   6   40.7 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/vendors.c...(27 chars)
+   7   41.0 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/microsoft...(29 chars)
+   8   41.0 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common.b7...(26 chars)
+   9   41.0 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/experienc...(30 chars)
+  10   42.1 s  HEAD assets.msn.com/statics/icons/favicon.ico
+  11   42.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/web-compo...(64 chars)
+  12   42.3 s  GET  c.msn.com/c.gif
+  13   42.3 s  GET  sb.scorecardresearch.com/b
+  14   42.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/web-compo...(67 chars)
+  15   42.3 s  GET  assets.msn.com/service/msn/user
+  16   42.3 s  GET  assets.msn.com/staticsb/statics/latest/fluent-icons/arrow_up_24_regular.svg
+  17   42.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/experienc...(90 chars)
+  18   42.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/experienc...(91 chars)
+  19   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AA13Q6AL.img
+  20   42.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/node_modu...(67 chars)
+  21   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AAdSfFf.img
+  22   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AA18wU7w.img
+  23   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/BBQUSnZ.img
+  24   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AAdTRDX.img
+  25   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AAcHSdq.img
+  26   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/BB1msMIy
+  27   42.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/BB1msMIy.img
+  28   42.5 s  POST browser.events.data.msn.com/OneCollector/1.0
+  29   42.7 s  GET  c.bing.com/c.gif
+  30   44.4 s  GET  sb.scorecardresearch.com/b2
+  31   44.4 s  GET  assets.msn.com/staticsb/statics/latest/fluent-icons/navigation_20_filled.svg
+  32   44.4 s  GET  c.msn.com/c.gif
+  33   44.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/ocvFeedba...(31 chars)
+  34   44.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/sign-in-c...(38 chars)
+  35   45.1 s  GET  assets.msn.com/statics/icons/favicon_newtabpage.png
+  36   45.1 s  GET  www.bing.com/qbox
+  37   45.3 s  POST browser.events.data.msn.com/OneCollector/1.0
+  38   45.3 s  POST browser.events.data.msn.com/OneCollector/1.0
+  39   45.3 s  POST browser.events.data.msn.com/OneCollector/1.0
+  40   45.3 s  OPTIONS assets.msn.com/service/news/feed/pages/rubyfeed
+  41   45.4 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/msn-conse...(39 chars)
+  42   45.4 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-ot...(33 chars)
+  43   45.4 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-sp...(43 chars)
+  44   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-fe...(36 chars)
+  45   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-cs...(33 chars)
+  46   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/experienc...(62 chars)
+  47   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/float-but...(41 chars)
+  48   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/dompurify...(37 chars)
+  49   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-se...(44 chars)
+  50   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/diagnosti...(41 chars)
+  51   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/libs_wea...(112 chars)
+  52   45.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/location-...(33 chars)
+  53   45.5 s  GET  assets.msn.com/service/news/feed/pages/rubyfeed
+  54   45.5 s  GET  ntp.msn.com/edge/ntp/service-worker.js
+  55   45.7 s  GET  assets.msn.com/staticsb/statics/latest/fluent-icons/dismiss_20_regular.svg
+  56   45.7 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/backgroun...(38 chars)
+  57   45.8 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/card-acti...(35 chars)
+  58   45.9 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/channel-d...(42 chars)
+  59   46.0 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/channel-s...(33 chars)
+  60   46.1 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/clarity.4...(27 chars)
+  61   46.2 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/codex-bin...(35 chars)
+  62   46.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/MarketMis...(43 chars)
+  63   46.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/BB1msKEv
+  64   46.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/BB1msOOX
+  65   46.3 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/BB1msBaF
+  66   46.3 s  POST browser.events.data.msn.com/OneCollector/1.0
+  67   46.6 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-mo...(36 chars)
+  68   47.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-se...(35 chars)
+  69   47.8 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-sp...(37 chars)
+  70   48.1 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/common-wi...(48 chars)
+  71   48.6 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/libs_ad-s...(71 chars)
+  72   48.7 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/libs_feed...(57 chars)
+  73   48.8 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/libs_soci...(74 chars)
+  74   49.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/nas-highl...(36 chars)
+  75   49.7 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/nas-highl...(38 chars)
+  76   49.8 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/nativeads...(38 chars)
+  77   49.9 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/node_modu...(67 chars)
+  78   50.5 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/nurturing...(47 chars)
+  79   51.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/pill-wc.9...(27 chars)
+  80   51.3 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/SignInDat...(30 chars)
+  81   51.4 s  GET  assets.msn.com/bundles/v1/edgeChromium/latest/ruby/waffle-wc...(29 chars)
+  82   51.5 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1cLbwq
+  83   51.5 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1sFuPI
+  84   51.5 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AAAAWUx
+  85   51.5 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/AAtK5aP
+  86   51.6 s  GET  img-s-msn-com.akamaized.net/tenant/amp/entityid/BB18CMuA
+  87   51.6 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Excel_24x.svg
+  88   51.7 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/OneDrive_24x.svg
+  89   51.7 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/OneNote_24x.svg
+  90   51.7 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Outlook_24x.svg
+  91   51.8 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/PowerAutomate_2...
+  92   51.8 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/PowerBI_24x.svg
+  93   51.8 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/PowerPoint_24x.svg
+  94   51.8 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/SharePoint_24x.svg
+  95   52.1 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Skype_24x.svg
+  96   52.4 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Sway_24x.svg
+  97   52.5 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Teams_24x.svg
+  98   52.6 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Visio_24x.svg
+  99   52.8 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Word_24x.svg
+ 100   52.9 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Engage_24x.svg
+ 101   52.9 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Yammer_24x.svg
+ 102   52.9 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Calendar_24x.svg
+ 103   53.0 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/ToDo_24x.svg
+ 104   53.0 s  GET  assets.msn.com/staticsb/statics/latest/icons/office-icons/Viva_24x.svg
+ 105   53.0 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeed.svg
+ 106   53.4 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeedBg.svg
+ 107   53.4 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeedDark.svg
+ 108   53.4 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeedDarkBg.svg
+ 109   53.5 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeed.svg
+ 110   53.5 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeedBg.svg
+ 111   53.5 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeedDark.svg
+ 112   53.5 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeedDarkBg.svg
+ 113   53.6 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollForFeed.svg
+ 114   53.6 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollForFeedBg.svg
+ 115   53.6 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollForFeedDark.svg
+ 116   53.7 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollForFeedDarkBg...
+ 117   53.7 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/edit_20_filled.svg
+ 118   54.0 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/edit_20_regular.svg
+ 119   54.2 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/BackGroundButton.svg
+ 120   54.3 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/BackGroundButtonDar...
+ 121   54.5 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ManageTheme.svg
+ 122   54.7 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ManageThemeDark.svg
+ 123   54.8 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewLessFeed.svg
+ 124   54.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewLessFeedBg.svg
+ 125   54.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewLessFeedDark.svg
+ 126   55.0 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewLessFeedDarkBg.svg
+ 127   55.0 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewMoreFeed.svg
+ 128   55.1 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewMoreFeedBg.svg
+ 129   55.3 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewMoreFeedDark.svg
+ 130   55.3 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewMoreFeedDarkBg.svg
+ 131   55.4 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewScrollForFeed.svg
+ 132   55.7 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewScrollForFeedBg.svg
+ 133   55.8 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewScrollForFeedDar...
+ 134   55.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/NewScroll...(26 chars)
+ 135   55.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeedWidgets.svg
+ 136   55.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeedBgWidgets.svg
+ 137   55.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeedDarkWidgets...
+ 138   56.1 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/LessFeedD...(25 chars)
+ 139   56.1 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeedWidgets.svg
+ 140   56.3 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeedBgWidgets.svg
+ 141   56.4 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeedDarkWidgets...
+ 142   56.5 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/MoreFeedD...(25 chars)
+ 143   56.5 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollForFeedWidget...
+ 144   56.6 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollFor...(26 chars)
+ 145   56.6 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollFor...(28 chars)
+ 146   56.6 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/ScrollFor...(30 chars)
+ 147   56.7 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/FeedSettings.svg
+ 148   56.7 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/PersonalizeStarColor.svg
+ 149   56.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/Rewards.svg
+ 150   56.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/RewardsDark.svg
+ 151   56.9 s  GET  assets.msn.com/staticsb/statics/latest/icons-wc/icons/RewardsCoinHundred.svg
+ 152   57.0 s  GET  assets.msn.com/staticsb/statics/latest/fonts/ginto/ginto.woff2
+
+ 152 requests

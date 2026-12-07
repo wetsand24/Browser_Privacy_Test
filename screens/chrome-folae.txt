@@ -1,0 +1,10 @@
+ message 11    chrome.exe  ->  www.google.com                         43.5 s after Chrome opened
+ GET /async/folae
+ all 4 parameters
+
+     async = _fmt:pb
+     udm = 50
+     client_locale = en-US
+     client_country = us
+
+   reply: 200  application/x-protobuffer

@@ -1,0 +1,25 @@
+ message 32    chrome.exe  ->  clientservices.googleapis.com          90.8 s after Chrome opened
+ POST /uma/v2                                                                       92,557 bytes
+ 21 of 121 lines shown
+
+   client_id: 10135896426117711204
+   system_profile
+     application_locale: en-US
+     hardware
+       system_ram_mb: 6142
+       primary_screen_width: 1280
+       primary_screen_height: 720
+       gpu
+         vendor_id: 5140
+       cpu
+         vendor_name: GenuineIntel
+         num_cores: 4
+       motherboard
+         manufacturer: Microsoft Corporation
+         model: Virtual Machine
+         bios_version: VRTUAL - 1
+     antivirus_product [x1]
+       product_state: STATE ON
+   histogram_event [x2529]
+   time_log_closed
+     time_zone_offset_from_gmt_sec: 0

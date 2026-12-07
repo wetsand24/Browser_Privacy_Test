@@ -1,0 +1,25 @@
+ message 51    msedge.exe  ->  browser.events.data.msn.com              42.5 s after Edge opened
+ POST /OneCollector/1.0                                                        JSON, 5,489 bytes
+ 21 of 172 lines shown, location covered
+
+   ext
+     sdk
+       installId: 663efd19-0920-4736-ab8a-5effeb367320
+     user
+       localId: t:36E9D63A54176FE738B1CE19559E6EFB
+     loc
+       tz: +00:00
+   data
+     browser
+       clientId: 36E9D63A54176FE738B1CE19559E6EFB
+       muid: 36E9D63A54176FE738B1CE19559E6EFB
+     user
+       isSignedIn: false
+     debug
+       geoCityCf: 8
+       geoCountryCf: 8
+       geoSubdivision: [location hidden]
+       detectedDetails
+         cookieValue: en-US||ca|en-ca|en-ca|en||reason=RevIP:ca|cf=8|RefA=6b10aea385...(110 chars)
+         mktgeoCountryCode: ca
+       detectedIP: [address hidden]

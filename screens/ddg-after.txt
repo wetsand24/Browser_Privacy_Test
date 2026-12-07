@@ -1,0 +1,16 @@
+ DuckDuckGo    still running a minute after the window closed                closed 18:03:17 UTC
+
+   program                   --type                                  started (UTC)
+   DuckDuckGo.exe            (main)                                  17:57:38
+   DuckDuckGo.WebView.exe    (main)                                  17:57:39
+   DuckDuckGo.WebView.exe    crashpad-handler                        17:57:40
+   DuckDuckGo.WebView.exe    gpu-process                             17:57:41
+   DuckDuckGo.WebView.exe    utility network.mojom.NetworkService    17:57:41
+   DuckDuckGo.WebView.exe    utility storage.mojom.StorageService    17:57:42
+   DuckDuckGo.WebView.exe    renderer                                17:57:43
+   DuckDuckGo.WebView.exe    utility ddg.mojom.PixelReporterFactory  17:57:43
+   DuckDuckGo.WebView.exe    renderer                                17:57:45
+   DuckDuckGo.WebView.exe    renderer                                17:57:45
+
+   connections in that minute: 0
+   (all 10 started with the second start, none after the close)

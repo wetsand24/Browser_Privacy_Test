@@ -1,0 +1,11 @@
+ Opera GX    opera.exe    its requests to temu.com and crunchyroll.com                9 requests
+
+  36   19.8 s  GET  www.temu.com/
+  40   19.8 s  GET  crunchyroll.com/
+  54   20.2 s  GET  www.crunchyroll.com/
+  70   23.9 s  GET  crunchyroll.com/apple-touch-icon.png
+  71   24.2 s  GET  www.temu.com/favicon.ico
+  72   24.3 s  GET  www.crunchyroll.com/apple-touch-icon.png
+  73   24.4 s  GET  crunchyroll.com/apple-touch-icon-precomposed.png
+  74   24.5 s  GET  www.crunchyroll.com/apple-touch-icon-precomposed.png
+  75   24.5 s  GET  static.crunchyroll.com/cxweb/assets/img/og-image.png

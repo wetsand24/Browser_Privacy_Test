@@ -1,0 +1,18 @@
+ message 10    brave.exe  ->  usage-ping.brave.com                     58.7 s after Brave opened
+ GET /1/usage/brave-core
+ all 14 parameters
+
+     platform = winx64-bc
+     channel = release
+     version = 1.100.59
+     daily = true
+     weekly = true
+     monthly = true
+     first = true
+     woi = 2026-11-30
+     dtoi = 2026-12-03
+     ref = BRV001
+     braveSearch = 0
+     googleSearch = 0
+     otherSearch = 0
+     staleSearch = 0
